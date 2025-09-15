@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "dasdasd",
+			"Path": "C:\\Users\\luiza\\OneDrive\\Documentos\\Unreal Projects\\dasdasd\\Source\\dasdasd.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "dasdasdEditor",
+			"Path": "C:\\Users\\luiza\\OneDrive\\Documentos\\Unreal Projects\\dasdasd\\Source\\dasdasdEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

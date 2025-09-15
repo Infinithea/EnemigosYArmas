@@ -1,0 +1,135 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <None Include="..\..\dasdasd.uproject" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{E213EF12-1A95-4AA4-8247-F04A1DEDAC0D}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\dasdasd.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\dasdasdEditor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <Filter Include="Config">
+      <UniqueIdentifier>{D24692D5-57AE-4166-8CF0-1FAAB6A6256C}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEditorPerProjectUserSettings.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <Filter Include="Source\dasdasd">
+      <UniqueIdentifier>{DD427210-89A3-4B17-AAE7-1C1AA8C82207}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\dasdasd\Arma.cpp">
+      <Filter>Source\dasdasd</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\dasdasd\Arma.h">
+      <Filter>Source\dasdasd</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\dasdasd\ArmaArco.cpp">
+      <Filter>Source\dasdasd</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\dasdasd\ArmaArco.h">
+      <Filter>Source\dasdasd</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\dasdasd\ArmaEspada.cpp">
+      <Filter>Source\dasdasd</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\dasdasd\ArmaEspada.h">
+      <Filter>Source\dasdasd</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\dasdasd\ArmaHacha.cpp">
+      <Filter>Source\dasdasd</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\dasdasd\ArmaHacha.h">
+      <Filter>Source\dasdasd</Filter>
+    </ClInclude>
+    <None Include="..\..\Source\dasdasd\dasdasd.Build.cs">
+      <Filter>Source\dasdasd</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\dasdasd\dasdasd.cpp">
+      <Filter>Source\dasdasd</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\dasdasd\dasdasd.h">
+      <Filter>Source\dasdasd</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\dasdasd\dasdasdCharacter.cpp">
+      <Filter>Source\dasdasd</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\dasdasd\dasdasdCharacter.h">
+      <Filter>Source\dasdasd</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\dasdasd\dasdasdGameMode.cpp">
+      <Filter>Source\dasdasd</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\dasdasd\dasdasdGameMode.h">
+      <Filter>Source\dasdasd</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\dasdasd\dasdasdHUD.cpp">
+      <Filter>Source\dasdasd</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\dasdasd\dasdasdHUD.h">
+      <Filter>Source\dasdasd</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\dasdasd\dasdasdProjectile.cpp">
+      <Filter>Source\dasdasd</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\dasdasd\dasdasdProjectile.h">
+      <Filter>Source\dasdasd</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\dasdasd\Enemigo.cpp">
+      <Filter>Source\dasdasd</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\dasdasd\Enemigo.h">
+      <Filter>Source\dasdasd</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\dasdasd\EnemigoArquera.cpp">
+      <Filter>Source\dasdasd</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\dasdasd\EnemigoArquera.h">
+      <Filter>Source\dasdasd</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\dasdasd\EnemigoGordo.cpp">
+      <Filter>Source\dasdasd</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\dasdasd\EnemigoGordo.h">
+      <Filter>Source\dasdasd</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\dasdasd\EnemigoOrco.cpp">
+      <Filter>Source\dasdasd</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\dasdasd\EnemigoOrco.h">
+      <Filter>Source\dasdasd</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\dasdasd\Flecha.cpp">
+      <Filter>Source\dasdasd</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\dasdasd\Flecha.h">
+      <Filter>Source\dasdasd</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\dasdasd\MyAnimNotify.cpp">
+      <Filter>Source\dasdasd</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\dasdasd\MyAnimNotify.h">
+      <Filter>Source\dasdasd</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\dasdasd\MyPersonajePaladin.cpp">
+      <Filter>Source\dasdasd</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\dasdasd\MyPersonajePaladin.h">
+      <Filter>Source\dasdasd</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

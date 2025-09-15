@@ -1,0 +1,5 @@
+C:\Users\luiza\OneDrive\Documentos\Unreal Projects\dasdasd\Intermediate\Build\Win64\UE4Editor\Development\dasdasd\Definitions.dasdasd.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/GeneratedCppIncludes.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/MetaData.h
+C:\Users\luiza\OneDrive\Documentos\Unreal Projects\dasdasd\Source\dasdasd/dasdasdProjectile.h
+C:\Users\luiza\OneDrive\Documentos\Unreal Projects\dasdasd\Intermediate\Build\Win64\UE4Editor\Inc\dasdasd\dasdasdProjectile.generated.h

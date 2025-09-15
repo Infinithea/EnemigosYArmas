@@ -1,0 +1,16 @@
+C:\Users\luiza\OneDrive\Documentos\Unreal Projects\dasdasd\Intermediate\Build\Win64\UE4Editor\Development\dasdasd\Definitions.dasdasd.h
+C:\Users\luiza\OneDrive\Documentos\Unreal Projects\dasdasd\Source\dasdasd\ArmaArco.h
+C:\Users\luiza\OneDrive\Documentos\Unreal Projects\dasdasd\Source\dasdasd\Arma.h
+C:\Users\luiza\OneDrive\Documentos\Unreal Projects\dasdasd\Intermediate\Build\Win64\UE4Editor\Inc\dasdasd\Arma.generated.h
+C:\Users\luiza\OneDrive\Documentos\Unreal Projects\dasdasd\Source\dasdasd\Flecha.h
+C:\Users\luiza\OneDrive\Documentos\Unreal Projects\dasdasd\Intermediate\Build\Win64\UE4Editor\Inc\dasdasd\Flecha.generated.h
+C:\Users\luiza\OneDrive\Documentos\Unreal Projects\dasdasd\Intermediate\Build\Win64\UE4Editor\Inc\dasdasd\ArmaArco.generated.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\Kismet/GameplayStatics.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\Kismet/KismetSystemLibrary.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/PropertyAccessUtil.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\KismetSystemLibrary.generated.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\Sound/DialogueTypes.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\DialogueTypes.generated.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\Kismet\GameplayStaticsTypes.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\GameplayStaticsTypes.generated.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\GameplayStatics.generated.h

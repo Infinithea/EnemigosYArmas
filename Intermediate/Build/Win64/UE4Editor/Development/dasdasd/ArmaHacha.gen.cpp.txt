@@ -1,0 +1,7 @@
+C:\Users\luiza\OneDrive\Documentos\Unreal Projects\dasdasd\Intermediate\Build\Win64\UE4Editor\Development\dasdasd\Definitions.dasdasd.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/GeneratedCppIncludes.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/MetaData.h
+C:\Users\luiza\OneDrive\Documentos\Unreal Projects\dasdasd\Source\dasdasd/ArmaHacha.h
+C:\Users\luiza\OneDrive\Documentos\Unreal Projects\dasdasd\Source\dasdasd\Arma.h
+C:\Users\luiza\OneDrive\Documentos\Unreal Projects\dasdasd\Intermediate\Build\Win64\UE4Editor\Inc\dasdasd\Arma.generated.h
+C:\Users\luiza\OneDrive\Documentos\Unreal Projects\dasdasd\Intermediate\Build\Win64\UE4Editor\Inc\dasdasd\ArmaHacha.generated.h

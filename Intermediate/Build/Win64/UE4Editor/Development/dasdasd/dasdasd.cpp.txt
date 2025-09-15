@@ -1,0 +1,2 @@
+C:\Users\luiza\OneDrive\Documentos\Unreal Projects\dasdasd\Intermediate\Build\Win64\UE4Editor\Development\dasdasd\Definitions.dasdasd.h
+C:\Users\luiza\OneDrive\Documentos\Unreal Projects\dasdasd\Source\dasdasd\dasdasd.h

@@ -1,0 +1,23 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UE4Editor-dasdasd-3115.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"C:\Users\luiza\OneDrive\Documentos\Unreal Projects\dasdasd\Intermediate\Build\Win64\dasdasdEditor\Development\Engine\SharedPCH.Engine.ShadowErrors.h.obj"
+"C:\Users\luiza\OneDrive\Documentos\Unreal Projects\dasdasd\Intermediate\Build\Win64\UE4Editor\Development\dasdasd\dasdasd.cpp.obj"
+"C:\Users\luiza\OneDrive\Documentos\Unreal Projects\dasdasd\Intermediate\Build\Win64\UE4Editor\Development\dasdasd\dasdasdCharacter.cpp.obj"
+"C:\Users\luiza\OneDrive\Documentos\Unreal Projects\dasdasd\Intermediate\Build\Win64\UE4Editor\Development\dasdasd\dasdasdGameMode.cpp.obj"
+"C:\Users\luiza\OneDrive\Documentos\Unreal Projects\dasdasd\Intermediate\Build\Win64\UE4Editor\Development\dasdasd\dasdasdHUD.cpp.obj"
+"C:\Users\luiza\OneDrive\Documentos\Unreal Projects\dasdasd\Intermediate\Build\Win64\UE4Editor\Development\dasdasd\dasdasdProjectile.cpp.obj"
+"C:\Users\luiza\OneDrive\Documentos\Unreal Projects\dasdasd\Intermediate\Build\Win64\UE4Editor\Development\dasdasd\MyPersonajePaladin.cpp.obj"
+"C:\Users\luiza\OneDrive\Documentos\Unreal Projects\dasdasd\Intermediate\Build\Win64\UE4Editor\Development\dasdasd\dasdasd.init.gen.cpp.obj"
+"C:\Users\luiza\OneDrive\Documentos\Unreal Projects\dasdasd\Intermediate\Build\Win64\UE4Editor\Development\dasdasd\dasdasdCharacter.gen.cpp.obj"
+"C:\Users\luiza\OneDrive\Documentos\Unreal Projects\dasdasd\Intermediate\Build\Win64\UE4Editor\Development\dasdasd\dasdasdGameMode.gen.cpp.obj"
+"C:\Users\luiza\OneDrive\Documentos\Unreal Projects\dasdasd\Intermediate\Build\Win64\UE4Editor\Development\dasdasd\dasdasdHUD.gen.cpp.obj"
+"C:\Users\luiza\OneDrive\Documentos\Unreal Projects\dasdasd\Intermediate\Build\Win64\UE4Editor\Development\dasdasd\dasdasdProjectile.gen.cpp.obj"
+"C:\Users\luiza\OneDrive\Documentos\Unreal Projects\dasdasd\Intermediate\Build\Win64\UE4Editor\Development\dasdasd\MyPersonajePaladin.gen.cpp.obj"
+"C:\Users\luiza\OneDrive\Documentos\Unreal Projects\dasdasd\Intermediate\Build\Win64\UE4Editor\Development\dasdasd\Default.rc2.res"
+/OUT:"C:\Users\luiza\OneDrive\Documentos\Unreal Projects\dasdasd\Intermediate\Build\Win64\UE4Editor\Development\dasdasd\UE4Editor-dasdasd-3115.lib"
